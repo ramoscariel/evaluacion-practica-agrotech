@@ -1,0 +1,79 @@
+PS C:\Users\akar3f\Desktop\integracion\evaluacion-practica-agrotech\first-camel-integration> mvn camel:run
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------< org.apache.camel.learn:first-camel-integration >----------- 
+[INFO] Building A Camel Route 1.0.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]--------------------------------- 
+[INFO] 
+[INFO] --- camel:3.18.4:run (default-cli) @ first-camel-integration ---
+[INFO] You can skip tests from the command line using: mvn camel:run -Dmaven.test.skip=true
+[INFO] Using custom org.apache.camel.learn.MainApp to initiate a CamelContext   
+[INFO] Classpath:
+[INFO]   /C:/Users/akar3f/Desktop/integracion/evaluacion-practica-agrotech/first-camel-integration/target/classes/
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-core/3.18.4/camel-core-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-core-engine/3.18.4/camel-core-engine-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-base-engine/3.18.4/camel-base-engine-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-core-reifier/3.18.4/camel-core-reifier-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-core-processor/3.18.4/camel-core-processor-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-core-languages/3.18.4/camel-core-languages-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-core-model/3.18.4/camel-core-model-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-bean/3.18.4/camel-bean-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-browse/3.18.4/camel-browse-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-cluster/3.18.4/camel-cluster-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-controlbus/3.18.4/camel-controlbus-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-dataformat/3.18.4/camel-dataformat-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-dataset/3.18.4/camel-dataset-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-direct/3.18.4/camel-direct-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-directvm/3.18.4/camel-directvm-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-file/3.18.4/camel-file-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-health/3.18.4/camel-health-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-language/3.18.4/camel-language-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-log/3.18.4/camel-log-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-mock/3.18.4/camel-mock-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-ref/3.18.4/camel-ref-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-rest/3.18.4/camel-rest-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-tooling-model/3.18.4/camel-tooling-model-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-util-json/3.18.4/camel-util-json-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-saga/3.18.4/camel-saga-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-scheduler/3.18.4/camel-scheduler-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-seda/3.18.4/camel-seda-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-stub/3.18.4/camel-stub-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-timer/3.18.4/camel-timer-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-validator/3.18.4/camel-validator-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-vm/3.18.4/camel-vm-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-xpath/3.18.4/camel-xpath-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-xslt/3.18.4/camel-xslt-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-xml-jaxb/3.18.4/camel-xml-jaxb-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/2.3.3/jakarta.xml.bind-api-2.3.3.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/jakarta/activation/jakarta.activation-api/1.2.2/jakarta.activation-api-1.2.2.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/com/sun/xml/bind/jaxb-core/2.3.0/jaxb-core-2.3.0.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.3/jaxb-impl-2.3.3.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/com/sun/activation/jakarta.activation/1.2.2/jakarta.activation-1.2.2.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-xml-jaxp/3.18.4/camel-xml-jaxp-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-xml-io-util/3.18.4/camel-xml-io-util-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-main/3.18.4/camel-main-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-api/3.18.4/camel-api-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-base/3.18.4/camel-base-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-management-api/3.18.4/camel-management-api-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-support/3.18.4/camel-support-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-util/3.18.4/camel-util-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-jackson/3.18.4/camel-jackson-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.14.0/jackson-databind-2.14.0.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.14.0/jackson-annotations-2.14.0.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.14.0/jackson-core-2.14.0.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-jdbc/3.18.4/camel-jdbc-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/apache/camel/camel-sql/3.18.4/camel-sql-3.18.4.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/springframework/spring-jdbc/5.3.24/spring-jdbc-5.3.24.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/springframework/spring-beans/5.3.24/spring-beans-5.3.24.jar
+[INFO]   /C:/Users/akar3f/.m2/repository/org/springframework/spring-core/5.3.24/spring-core-5.3.24.jar
+[che.camel.learn.MainApp.main()] AbstractCamelContext           INFO  Routes startup (started:4)
+[che.camel.learn.MainApp.main()] AbstractCamelContext           INFO      Started csv-transfer (file://..)
+[che.camel.learn.MainApp.main()] AbstractCamelContext           INFO      Started rpc-servidor (direct://rpc.obtenerUltimo)
+[che.camel.learn.MainApp.main()] AbstractCamelContext           INFO      Started rpc-cliente (direct://solicitarLectura)  
+[che.camel.learn.MainApp.main()] AbstractCamelContext           INFO      Started route1 (timer://rpcTrigger)
+[che.camel.learn.MainApp.main()] AbstractCamelContext           INFO  Apache Camel 3.18.4 (camel-1) started in 871ms (build:72ms init:465ms start:334ms JVM-uptime:8s)
+[thread #2 - timer://rpcTrigger] rpc-cliente                    INFO  [CLIENTE] Solicitando lectura del sensor S002        
+[thread #2 - timer://rpcTrigger] rpc-servidor                   INFO  [SERVIDOR] Solicitud recibida para sensor S002       
+[thread #2 - timer://rpcTrigger] rpc-cliente                    INFO  [CLIENTE] Respuesta recibida: {"id":"S002","humedad":50.0,"temperatura":25.1,"fecha":"2025-05-22"}
